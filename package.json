@@ -32,7 +32,7 @@
     "@commitlint/cli": "^21.2.4",
     "@pplancq/commitlint-config": "^4.0.12",
     "@pplancq/eslint-config": "^7.0.0",
-    "@pplancq/prettier-config": "^5.0.4",
+    "@pplancq/prettier-config": "^5.0.5",
     "@pplancq/stylelint-config": "^6.1.8",
     "@rsbuild/core": "^2.3.4",
     "@rsbuild/plugin-eslint": "^2.0.2",

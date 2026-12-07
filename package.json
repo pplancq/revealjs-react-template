@@ -33,7 +33,7 @@
     "@pplancq/commitlint-config": "^4.0.12",
     "@pplancq/eslint-config": "^7.0.0",
     "@pplancq/prettier-config": "^5.0.5",
-    "@pplancq/stylelint-config": "^6.1.8",
+    "@pplancq/stylelint-config": "^7.0.0",
     "@rsbuild/core": "^2.3.7",
     "@rsbuild/plugin-eslint": "^2.0.2",
     "@rsbuild/plugin-react": "^2.1.1",
@@ -47,7 +47,6 @@
     "lint-staged": "^17.6.3",
     "prettier": "^3.10.1",
     "stylelint": "^18.0.0",
-    "stylelint-prettier": "^5.1.0",
     "tsc-files": "^1.1.4",
     "typescript": "^6.0.3"
   },

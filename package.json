@@ -31,7 +31,7 @@
   "devDependencies": {
     "@commitlint/cli": "^21.3.0",
     "@pplancq/commitlint-config": "^4.0.13",
-    "@pplancq/eslint-config": "^7.1.0",
+    "@pplancq/eslint-config": "^7.1.1",
     "@pplancq/prettier-config": "^5.0.6",
     "@pplancq/stylelint-config": "^7.0.0",
     "@rsbuild/core": "^2.3.10",
@@ -41,11 +41,11 @@
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "concurrently": "^10.1.0",
-    "eslint": "^10.16.0",
+    "eslint": "^10.17.0",
     "eslint-plugin-prettier": "^5.5.7",
     "husky": "^9.1.7",
     "lint-staged": "^17.7.0",
-    "prettier": "^3.10.2",
+    "prettier": "^3.10.3",
     "stylelint": "^18.2.0",
     "tsc-files": "^1.1.4",
     "typescript": "^6.0.3"
